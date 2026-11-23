@@ -500,7 +500,12 @@ const contents = [
     2.2.5: Update Letter ins and outs
             add Search (Letter in) feature to appFormCreate for create,update letter in and out (move to globe search as soon)
     2.2.6: Update Events
-            add delete to event and fix event update targeted null on latter id ref`,
+            add delete to event and fix event update targeted null on latter id ref
+    2.2.7: Update Letter
+            add delete transactions letter in
+            remove unused variable in letter controller(count letter by stage)
+           Update Event
+            remove unfetch meeting type for composable calendar`,
     raw_html: "",
   },
   // {
