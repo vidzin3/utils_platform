@@ -505,7 +505,20 @@ const contents = [
             add delete transactions letter in
             remove unused variable in letter controller(count letter by stage)
            Update Event
-            remove unfetch meeting type for composable calendar`,
+            remove unfetch meeting type for composable calendar
+    2.2.8: Update Event
+            add Main stands Events dashboard
+            add new api service from frontend
+            update middleware for event board api
+    2.2.8.1 (patch): Update Event Board
+            fix route guard for event board and refetching event board every 5min
+    2.2.9
+       Update Event Board
+            add websocket (pusher) to event board to observe every updating events (realtime updated data)
+            - Install and config pusher to laravel
+            - Implement event board broadcasting
+            - Integrate broadcasting into controller
+            - Configure Frontend WebSocket Integration`,
     raw_html: "",
   },
   // {
