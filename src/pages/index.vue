@@ -36,196 +36,196 @@ const contents = [
   //   `,
   //   raw_html: "",
   // },
-  {
-    title: "Planning budget",
-    description: "",
-    is_content: false,
-    content: ``,
-    raw_html: `
-      <div class="max-w-4xl mx-auto space-y-6">
-        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 shadow-lg">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-10 h-10 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center font-bold">
-              1
-            </div>
-            <h2 class="text-xl font-semibold">Savings Goal</h2>
-          </div>
-          <div class="bg-zinc-800/60 rounded-xl p-4 border border-zinc-700">
-            <div class="flex justify-between items-center">
-              <p class="text-zinc-300">
-                Get <span class="text-green-400 font-semibold">$400</span> salary bonus
-                and add it to savings until reaching
-                <span class="text-cyan-400 font-semibold">$1000</span>.
-              </p>
-              <div class="flex g-2 items-center px-2 border border-green-500 bg-green-400/15 rounded-full">
-                <div class="rounded-full w-[10px] h-[10px] mr-2 bg-green-500"></div>
-                <span>done</span>
-              </div>
-            </div>
-            <div class="mt-4">
-              <div class="flex justify-between text-sm mb-2 text-zinc-400">
-                <span>Progress</span>
-                <span>$1100 / $1000</span>
-              </div>
-              <div class="w-full h-3 bg-zinc-700 rounded-full overflow-hidden relative">
-                <div class="absolute h-full w-[100%] bg-gradient-to-r from-green-400 to-red-400 rounded-full"></div>
-                <div class="absolute h-full w-[100%] bg-gradient-to-r from-green-400 to-cyan-400 rounded-full"></div>
-              </div>
-            </div>
-          </div>
-        </div>
+  // {
+  //   title: "Planning budget",
+  //   description: "",
+  //   is_content: false,
+  //   content: ``,
+  //   raw_html: `
+  //     <div class="max-w-4xl mx-auto space-y-6">
+  //       <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 shadow-lg">
+  //         <div class="flex items-center gap-3 mb-4">
+  //           <div class="w-10 h-10 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center font-bold">
+  //             1
+  //           </div>
+  //           <h2 class="text-xl font-semibold">Savings Goal</h2>
+  //         </div>
+  //         <div class="bg-zinc-800/60 rounded-xl p-4 border border-zinc-700">
+  //           <div class="flex justify-between items-center">
+  //             <p class="text-zinc-300">
+  //               Get <span class="text-green-400 font-semibold">$400</span> salary bonus
+  //               and add it to savings until reaching
+  //               <span class="text-cyan-400 font-semibold">$1000</span>.
+  //             </p>
+  //             <div class="flex g-2 items-center px-2 border border-green-500 bg-green-400/15 rounded-full">
+  //               <div class="rounded-full w-[10px] h-[10px] mr-2 bg-green-500"></div>
+  //               <span>done</span>
+  //             </div>
+  //           </div>
+  //           <div class="mt-4">
+  //             <div class="flex justify-between text-sm mb-2 text-zinc-400">
+  //               <span>Progress</span>
+  //               <span>$1100 / $1000</span>
+  //             </div>
+  //             <div class="w-full h-3 bg-zinc-700 rounded-full overflow-hidden relative">
+  //               <div class="absolute h-full w-[100%] bg-gradient-to-r from-green-400 to-red-400 rounded-full"></div>
+  //               <div class="absolute h-full w-[100%] bg-gradient-to-r from-green-400 to-cyan-400 rounded-full"></div>
+  //             </div>
+  //           </div>
+  //         </div>
+  //       </div>
 
-        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 shadow-lg">
-          <div class="flex items-center gap-3 mb-5">
-            <div class="w-10 h-10 rounded-full bg-pink-500/20 text-pink-400 flex items-center justify-center font-bold">
-              2
-            </div>
-            <h2 class="text-xl font-semibold">Birthday Gifts</h2>
-          </div>
+  //       <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 shadow-lg">
+  //         <div class="flex items-center gap-3 mb-5">
+  //           <div class="w-10 h-10 rounded-full bg-pink-500/20 text-pink-400 flex items-center justify-center font-bold">
+  //             2
+  //           </div>
+  //           <h2 class="text-xl font-semibold">Birthday Gifts</h2>
+  //         </div>
 
-          <div class="grid md:grid-cols-2 gap-4">
-            <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
-              <div class="flex items-center justify-between">
-                <h3 class="font-semibold text-lg">🎹 Sister</h3>
-                <span class="text-sm bg-cyan-500/20 text-cyan-300 px-3 py-1 rounded-full">
-                  $20 - $40
-                </span>
-              </div>
-              <p class="mt-3 text-zinc-300">
-                Buy a keyboard as a birthday gift.
-              </p>
-            </div>
+  //         <div class="grid md:grid-cols-2 gap-4">
+  //           <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
+  //             <div class="flex items-center justify-between">
+  //               <h3 class="font-semibold text-lg">🎹 Sister</h3>
+  //               <span class="text-sm bg-cyan-500/20 text-cyan-300 px-3 py-1 rounded-full">
+  //                 $20 - $40
+  //               </span>
+  //             </div>
+  //             <p class="mt-3 text-zinc-300">
+  //               Buy a keyboard as a birthday gift.
+  //             </p>
+  //           </div>
 
-            <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
-              <div class="flex items-center justify-between">
-                <h3 class="font-semibold text-lg">⌚ Brother</h3>
-                <span class="text-sm bg-orange-500/20 text-orange-300 px-3 py-1 rounded-full">
-                  $10 - $20
-                </span>
-              </div>
-              <p class="mt-3 text-zinc-300">
-                Buy a watch as a birthday gift.
-              </p>
-            </div>
-          </div>
-        </div>
+  //           <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
+  //             <div class="flex items-center justify-between">
+  //               <h3 class="font-semibold text-lg">⌚ Brother</h3>
+  //               <span class="text-sm bg-orange-500/20 text-orange-300 px-3 py-1 rounded-full">
+  //                 $10 - $20
+  //               </span>
+  //             </div>
+  //             <p class="mt-3 text-zinc-300">
+  //               Buy a watch as a birthday gift.
+  //             </p>
+  //           </div>
+  //         </div>
+  //       </div>
 
-        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 shadow-lg">
-          <div class="flex items-center gap-3 mb-5">
-            <div class="w-10 h-10 rounded-full bg-yellow-500/20 text-yellow-400 flex items-center justify-center font-bold">
-              3
-            </div>
-            <h2 class="text-xl font-semibold">Monthly Budget Plan</h2>
-          </div>
+  //       <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 shadow-lg">
+  //         <div class="flex items-center gap-3 mb-5">
+  //           <div class="w-10 h-10 rounded-full bg-yellow-500/20 text-yellow-400 flex items-center justify-center font-bold">
+  //             3
+  //           </div>
+  //           <h2 class="text-xl font-semibold">Monthly Budget Plan</h2>
+  //         </div>
 
-          <div class="grid md:grid-cols-2 gap-5">
+  //         <div class="grid md:grid-cols-2 gap-5">
 
-            <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
-              <p class="text-zinc-400 text-sm mb-2">Monthly Salary</p>
-              <h3 class="text-3xl font-bold text-green-400">$200</h3>
-            </div>
+  //           <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
+  //             <p class="text-zinc-400 text-sm mb-2">Monthly Salary</p>
+  //             <h3 class="text-3xl font-bold text-green-400">$200</h3>
+  //           </div>
 
-            <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
-              <p class="text-zinc-400 text-sm mb-2">Savings Target</p>
+  //           <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
+  //             <p class="text-zinc-400 text-sm mb-2">Savings Target</p>
 
-              <div class="space-y-2">
-                <div class="flex justify-between">
-                  <span>Preferred</span>
-                  <span class="text-cyan-400 font-semibold">$100</span>
-                </div>
+  //             <div class="space-y-2">
+  //               <div class="flex justify-between">
+  //                 <span>Preferred</span>
+  //                 <span class="text-cyan-400 font-semibold">$100</span>
+  //               </div>
 
-                <div class="flex justify-between">
-                  <span>Minimum</span>
-                  <span class="text-yellow-400 font-semibold">$50</span>
-                </div>
-              </div>
-            </div>
+  //               <div class="flex justify-between">
+  //                 <span>Minimum</span>
+  //                 <span class="text-yellow-400 font-semibold">$50</span>
+  //               </div>
+  //             </div>
+  //           </div>
 
-          </div>
+  //         </div>
 
-          <div class="mt-5 bg-zinc-800 rounded-xl p-5 border border-zinc-700">
-            <h4 class="font-semibold mb-3 text-lg">Spending Rules</h4>
+  //         <div class="mt-5 bg-zinc-800 rounded-xl p-5 border border-zinc-700">
+  //           <h4 class="font-semibold mb-3 text-lg">Spending Rules</h4>
 
-            <div class="space-y-2 text-zinc-300">
-              <div class="flex justify-between">
-                <span>Normal Spending</span>
-                <span>$100/month</span>
-              </div>
+  //           <div class="space-y-2 text-zinc-300">
+  //             <div class="flex justify-between">
+  //               <span>Normal Spending</span>
+  //               <span>$100/month</span>
+  //             </div>
 
-              <div class="flex justify-between">
-                <span>Max Spending</span>
-                <span class="text-orange-400">$150/month</span>
-              </div>
+  //             <div class="flex justify-between">
+  //               <span>Max Spending</span>
+  //               <span class="text-orange-400">$150/month</span>
+  //             </div>
 
-              <div class="mt-4 p-4 bg-zinc-900 rounded-lg border border-zinc-700 text-sm text-zinc-400">
-                If savings cannot reach <span class="text-cyan-400">$100</span>,
-                reduce savings by <span class="text-yellow-400">$50</span>
-                and increase spending budget by <span class="text-orange-400">$50</span>.
-              </div>
-            </div>
-          </div>
-        </div>
+  //             <div class="mt-4 p-4 bg-zinc-900 rounded-lg border border-zinc-700 text-sm text-zinc-400">
+  //               If savings cannot reach <span class="text-cyan-400">$100</span>,
+  //               reduce savings by <span class="text-yellow-400">$50</span>
+  //               and increase spending budget by <span class="text-orange-400">$50</span>.
+  //             </div>
+  //           </div>
+  //         </div>
+  //       </div>
 
-        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 shadow-lg">
-          <div class="flex items-center gap-3 mb-5">
-            <div class="w-10 h-10 rounded-full bg-cyan-500/20 text-cyan-400 flex items-center justify-center font-bold">
-              4
-            </div>
-            <h2 class="text-xl font-semibold">My Watch Wishlist</h2>
-          </div>
+  //       <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 shadow-lg">
+  //         <div class="flex items-center gap-3 mb-5">
+  //           <div class="w-10 h-10 rounded-full bg-cyan-500/20 text-cyan-400 flex items-center justify-center font-bold">
+  //             4
+  //           </div>
+  //           <h2 class="text-xl font-semibold">My Watch Wishlist</h2>
+  //         </div>
 
-          <div class="grid lg:grid-cols-2 gap-5">
-            <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
-              <div class="flex items-center justify-between mb-4">
-                <h3 class="font-semibold text-lg">⌚ Collected Watches</h3>
-                <span class="text-sm bg-green-500/20 text-green-300 px-3 py-1 rounded-full">
-                  $10 - $15
-                </span>
-              </div>
+  //         <div class="grid lg:grid-cols-2 gap-5">
+  //           <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
+  //             <div class="flex items-center justify-between mb-4">
+  //               <h3 class="font-semibold text-lg">⌚ Collected Watches</h3>
+  //               <span class="text-sm bg-green-500/20 text-green-300 px-3 py-1 rounded-full">
+  //                 $10 - $15
+  //               </span>
+  //             </div>
 
-              <div class="flex flex-wrap gap-2">
-                <span class="px-3 py-2 rounded-lg bg-zinc-700 text-zinc-200">F91W (Selected)</span>
-                <span class="px-3 py-2 rounded-lg bg-zinc-700 text-zinc-200">Poedagar (Selected)</span>
-                <span class="px-3 py-2 rounded-lg bg-zinc-700 text-zinc-200">Casio MTP-B145D-2A1 (Selected)</span>
-                <span class="px-3 py-2 rounded-lg bg-zinc-700 text-zinc-200">Casio MTP-1302D Blud dial (Selected)</span>
-              </div>
-            </div>
+  //             <div class="flex flex-wrap gap-2">
+  //               <span class="px-3 py-2 rounded-lg bg-zinc-700 text-zinc-200">F91W (Selected)</span>
+  //               <span class="px-3 py-2 rounded-lg bg-zinc-700 text-zinc-200">Poedagar (Selected)</span>
+  //               <span class="px-3 py-2 rounded-lg bg-zinc-700 text-zinc-200">Casio MTP-B145D-2A1 (Selected)</span>
+  //               <span class="px-3 py-2 rounded-lg bg-zinc-700 text-zinc-200">Casio MTP-1302D Blud dial (Selected)</span>
+  //             </div>
+  //           </div>
 
-            <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
-              <div class="flex items-center justify-between mb-4">
-                <h3 class="font-semibold text-lg">📱 Smart Watches</h3>
-                <span class="text-sm bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full">
-                  $50 - $100
-                </span>
-              </div>
+  //           <div class="bg-zinc-800 rounded-xl p-5 border border-zinc-700">
+  //             <div class="flex items-center justify-between mb-4">
+  //               <h3 class="font-semibold text-lg">📱 Smart Watches</h3>
+  //               <span class="text-sm bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full">
+  //                 $50 - $100
+  //               </span>
+  //             </div>
 
-              <div class="space-y-3">
-                <div class="flex items-center justify-between bg-zinc-700/60 rounded-lg p-3">
-                  <span>Blackshark GS3 Ultra</span>
-                  <span class="text-cyan-300">$85</span>
-                </div>
+  //             <div class="space-y-3">
+  //               <div class="flex items-center justify-between bg-zinc-700/60 rounded-lg p-3">
+  //                 <span>Blackshark GS3 Ultra</span>
+  //                 <span class="text-cyan-300">$85</span>
+  //               </div>
 
-                <div class="flex items-center justify-between bg-zinc-700/60 rounded-lg p-3">
-                  <span>CMF Watch Pro 2</span>
-                  <span class="text-cyan-300">$60 - $70</span>
-                </div>
+  //               <div class="flex items-center justify-between bg-zinc-700/60 rounded-lg p-3">
+  //                 <span>CMF Watch Pro 2</span>
+  //                 <span class="text-cyan-300">$60 - $70</span>
+  //               </div>
 
-                <div class="flex items-center justify-between bg-zinc-700/60 rounded-lg p-3">
-                  <span>Amazfit</span>
-                  <span class="text-cyan-300">$50 - $100</span>
-                </div>
+  //               <div class="flex items-center justify-between bg-zinc-700/60 rounded-lg p-3">
+  //                 <span>Amazfit</span>
+  //                 <span class="text-cyan-300">$50 - $100</span>
+  //               </div>
 
-                <div class="flex items-center justify-between bg-zinc-700/60 rounded-lg p-3">
-                  <span>Apple Watch (S3,S4,S5,S6)</span>
-                  <span class="text-cyan-300">$50 - $100</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    `,
-  },
+  //               <div class="flex items-center justify-between bg-zinc-700/60 rounded-lg p-3">
+  //                 <span>Apple Watch (S3,S4,S5,S6)</span>
+  //                 <span class="text-cyan-300">$50 - $100</span>
+  //               </div>
+  //             </div>
+  //           </div>
+  //         </div>
+  //       </div>
+  //     </div>
+  //   `,
+  // },
   {
     title: "C++ API Server",
     description:
