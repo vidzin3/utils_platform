@@ -11,4 +11,10 @@ const app = createApp(App)
 
 registerServices(app)
 
+app.config.errorHandler = (err, instance, info) => {
+    console.error('Global Vue Error:', err)
+    console.log('Component Instance:', instance?.$options?.name)
+    console.log('Vue Error Info:', info)
+}
+
 app.mount('#app')
