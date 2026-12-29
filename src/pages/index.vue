@@ -518,7 +518,11 @@ const contents = [
             - Install and config pusher to laravel
             - Implement event board broadcasting
             - Integrate broadcasting into controller
-            - Configure Frontend WebSocket Integration`,
+            - Configure Frontend WebSocket Integration
+    2.3.0: Update Event Board
+            update inferface data view
+            update responsive mobile view
+            remove time deplay for mobile view`,
     raw_html: "",
   },
   // {
